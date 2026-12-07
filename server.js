@@ -13,8 +13,8 @@ app.use(express.json());
 
 // Inisialisasi Klien Turso (menggunakan environment variable atau lokal file fallback)
 const db = createClient({
-  url: process.env.TURSO_DATABASE_URL || 'file:local.db',
-  authToken: process.env.TURSO_AUTH_TOKEN || '',
+  url: process.env.TURSO_DATABASE_URL || 'libsql://db-visitor-adzikri911-creator.aws-ap-southeast-1.turso.io',
+  authToken: process.env.TURSO_AUTH_TOKEN || 'eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3OTY2NTI3MDUsImlkIjoiMDFhMjUwZDgtNWYwMS03NzFjLWI4ZTAtYThlNGJkYjA4MzZkIiwia2lkIjoibzVHd1J6RmZtMEpkc0hSUmFiaWoyWkpOQ2ZYSUV2aHVqUXFSVVlhTDZDcyIsInJpZCI6IjY2MTExODRmLTVlZWYtNGEwYS05Y2NhLTJmN2E3NzA3NDQyZSJ9.sTYYaU7rkZlTS72iisLfPd9789HEb0O0mPkdKLRMwuNtcQWGaIEEfuGdKxcR-W2MiuR4Kd416l320rreIb4GDQ',
 });
 
 // Setup tabel visitor saat server pertama kali dinyalakan
