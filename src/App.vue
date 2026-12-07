@@ -10,14 +10,14 @@ const tabs = ['Home', 'About', 'Updates'];
 const server = ref({
   name: 'RAWSIDE ROLEPLAY',
   status: 'Server Online 24/7',
-  tagline: 'The Ultimate Indo Roleplay Experience — komunitas roleplay modern dengan sistem seimbang dan fitur eksklusif.',
-  ip: 'play.rawside-samp.com:7777',
-  discord: 'https://discord.gg/rawside',
+  tagline: 'Server kami menggunakan CEF jadi kalian harus punya client nya, client bisa di unduh di discord Rawside.',
+  ip: 'Join In Discord',
+  discord: 'https://discord.gg/v4xeBRqff',
   forum: 'https://rawside-samp.com',
   stats: [
-    { label: 'SLOTS', value: '200' },
+    { label: 'SLOTS', value: '180' },
     { label: 'MODE', value: 'ROLEPLAY' },
-    { label: 'VERSION', value: '0.3.7-R5' }
+    { label: 'VERSION', value: 'V2' }
   ],
   updates: [
     'Sistem Ekonomi & Pekerjaan Baru',
